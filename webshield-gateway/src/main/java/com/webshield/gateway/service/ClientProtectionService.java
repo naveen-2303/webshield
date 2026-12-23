@@ -1,6 +1,5 @@
 package com.webshield.gateway.service;
 
-import jakarta.annotation.PostConstruct;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 
@@ -11,18 +10,6 @@ public class ClientProtectionService {
 
     public ClientProtectionService(JdbcTemplate jdbc) {
         this.jdbc = jdbc;
-    }
-
-    @PostConstruct
-    public void initialize() {
-        jdbc.execute("""
-            CREATE TABLE IF NOT EXISTS LOGIN_ATTEMPTS (
-                client_ip VARCHAR(45) PRIMARY KEY,
-                failed_attempts INT NOT NULL DEFAULT 0,
-                window_started_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
-                last_attempt_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
-            )
-        """);
     }
 
     public boolean isBlocked(String ip) {

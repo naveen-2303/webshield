@@ -51,4 +51,4 @@ mvn -pl webshield-admin javafx:run
 
 I implemented all four Java modules for this academic team project, including the shared types, gateway, protected application and administration dashboard. The team approved public sharing. The standalone decision check and this guide were added during portfolio preparation. The original archive supplied no project license. No new license is granted. Dependencies retain their own terms.
 
-All four modules compiled with Java 21 using a separately assembled classpath. The five checks passed. A clean Maven build, database initialization and live UI session remain unverified.
+Local validation used JDK 21, Maven 3.9.11 and a fresh MySQL 8.4.6 database. Maven now runs four gateway tests. The separate five decision checks also passed. The packaged services were exercised through port 8080. Desktop verification on a physical display remains open. Reapplying the schema skips existing rules and does not repair pre-existing duplicates.
