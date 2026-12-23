@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | WebShield</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" href="/">WebShield<span>.</span></a>
+    <nav><a href="/">Home</a><a href="/register.html">Register</a></nav>
+</header>
+<main class="auth-container">
+    <section class="auth-card">
+        <div class="badge">SECURE ACCESS</div>
+        <h1>Welcome back</h1>
+        <p class="muted">Sign in to access your protected profile.</p>
+        <form id="loginForm">
+            <label>Username</label>
+            <input name="username" type="text" placeholder="Your username" required>
+            <label>Password</label>
+            <input name="password" type="password" placeholder="Your password" required>
+            <button class="button primary full" type="submit">Sign In</button>
+            <p id="message" class="message" aria-live="polite"></p>
+        </form>
+        <p class="switch">New to WebShield? <a href="/register.html">Create an account</a></p>
+    </section>
+</main>
+</body>
+</html>

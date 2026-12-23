@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | WebShield</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/app.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" href="/">WebShield<span>.</span></a>
+    <nav><a href="/">Home</a><button id="logoutButton" class="nav-button">Logout</button></nav>
+</header>
+<main class="profile-container">
+    <div class="badge">AUTHENTICATED SESSION</div>
+    <h1>Your Profile</h1>
+    <p class="muted">Your account information from the protected application.</p>
+    <section class="profile-card">
+        <div class="avatar">W</div>
+        <div>
+            <h2 id="profileName">Loading...</h2>
+            <p id="profileUsername" class="muted"></p>
+        </div>
+        <div class="profile-details">
+            <div><span>User ID</span><strong id="userId">-</strong></div>
+            <div><span>Username</span><strong id="username">-</strong></div>
+            <div><span>Full Name</span><strong id="fullName">-</strong></div>
+            <div><span>Email</span><strong id="email">-</strong></div>
+        </div>
+        <p id="message" class="message" aria-live="polite"></p>
+    </section>
+</main>
+</body>
+</html>

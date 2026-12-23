@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.log
+*.zip
+.env*
+*.pem
+*.key
+.idea/
+.vscode/
+*.iml
+application-local.*
